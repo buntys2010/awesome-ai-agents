@@ -20,6 +20,11 @@ Commercial and cloud-native platforms that offer governance, observability, secu
 - Overview: Agents for engineering teams (ops, on-call, docs)
 - Site: https://www.fine.dev/
 
+## Autotouch AI
+- Overview: AI-first B2B sales engagement platform with Research Tables, 5-provider verified contact enrichment, multichannel email/LinkedIn/parallel dialer sequences with human-in-the-loop approval before outreach goes out, 2-way Attio & HubSpot sync, and hosted Connected Apps MCP.
+- Site: https://www.autotouch.ai/
+- Repo: https://github.com/Autotouch-AI/autotouch-mcp
+
 ---
 
 ## What to look for (Enterprise Checklist)
