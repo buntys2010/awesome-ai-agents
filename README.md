@@ -56,6 +56,7 @@ A curated collection of **65+ frameworks**, **80+ research papers**, and **produ
 
 </td>
 <td width="33%">
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ### 🔍 **Explore & Compare**
 - 🧪 [Interactive Comparison](compare/index.html)
