@@ -368,6 +368,7 @@ python scripts/recommend.py --use_case coding --experience intermediate --deploy
 - **[AgentOps](https://github.com/AgentOps-AI/agentops)** — Monitoring
 - **[E2B](https://github.com/e2b-dev/e2b)** — Sandboxing
 - **[LangSmith](https://smith.langchain.com/)** — LangChain eval
+- **[Alook](https://alook.ai/multiplayer-ai)** — Open-source multiplayer AI team chat for teams, clients & local agents
 
 </td>
 <td width="33%">
